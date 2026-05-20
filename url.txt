@@ -1,0 +1,12 @@
+LINK URL MILESTONE 2
+
+MODEL ML
+Name : model_best_rf.pkl
+Link : https://drive.google.com/drive/folders/1AU3QIag9IttI_NrPfAfT11_16W-3plfw?usp=sharing
+
+MODEL DEPLOY
+Link : https://huggingface.co/spaces/muhalifikri/deployment_m2
+
+DATASET
+Link : https://www.kaggle.com/datasets/hopesb/student-depression-dataset
+

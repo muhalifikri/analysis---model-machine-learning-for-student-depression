@@ -1,0 +1,5 @@
+streamlit==1.44.0
+pandas
+feature-engine
+imblearn
+scikit-learn==1.6.1

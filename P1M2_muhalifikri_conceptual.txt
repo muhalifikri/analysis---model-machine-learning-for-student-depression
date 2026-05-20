@@ -1,0 +1,39 @@
+Nama : Muhammad Ali Fikri
+Batch : RMT - 053
+
+CONCEPTUAL PROBLEMS :
+
+1. Jelaskan latar belakang adanya bagging dan cara kerja bagging !
+
+Jawab:
+
+Bagging adalah metode atau cara untuk menggabungkan beberapa model agar diharapakan dapat menghasilkan hasil prediksi yang lebih stabil.
+metode ini muncul/diciptakan karena model seperti Decision tree memiliki kelemahan cenderung 'High Variance' dikarenakan model sangat kompleks sehingga sensitive terhadap perubahan kecil (overfitting). artinya jika data berubah sedikit saja maka hasil prediksi bisa berubah drastis. Oleha krena itu, Bagging muncul untuk mengatasinya.
+
+Cara kerja Bagging :
+ a. Bootstrapping : Dibuatlah subset data baru dari dataset asli, yaitu dengan cara mengambil secara acak dengan pengembalian atau 'Random Sampling with Replacement' yang artinya satu data bisa muncul berkali-kali.
+
+b. Parallel Training : Melatih satu model pada setiap subset data secara terpisah/parallel (biasanya model yang digunakan decision Tree)
+
+c. Aggregating : Setelah pelatihan semua model selesai, hasil semua prediksi digabungkan, dimana untuk model Classification menggunakan 'Majority Voting' (suara terbanyak) dan untuk model Regresi menggunakan nilai rata-rata hasil semua prediksi.
+
+
+2.Jelaskan perbedaan cara kerja algoritma Random Forest dengan algoritma boosting yang Anda pilih !
+
+Jawab:
+
+Random Forest merupakan pengembangan dari Bagging yaitu dengan cara kerja seperti membuat dan menggunakan banyak decision tree dimana nantinya setiap tree akan dilatih secara parallel dan menggunakan Bootstrap sampling dan subset fitur. Lalu untuk hasilnya didapatkan dari voting semua tree.
+
+Boosting (Gradient Boosting) Hampir sama namun menggunakan pendekatan berbeda dari bagging, dimana model akan membangun secara berurutan (sequential) dan setiap model baru akan berfokus memperbaiki error dari kesalahan sebelumnya.
+
+intinya Random Forest membangun model secara independent dan hasilnya akan digabungkan, kalau Boosting akan membangun model bertahap dan fokusnya adalah memperbaiki model sebelumnya.
+
+3. Jelaskan apa yang dimaksud dengan Cross Validation !
+
+Jawab:
+
+Suatu Teknik evaluasi model machine learning yaitu dengan membagi dataset menjadi beberapa bagian (fold) sama besar, dimana nantinya 1 bagian akan dijadikan test set dan bagian lain akan menjadi train set dan itu dilakukan berulang dan semua bagian akan pernah berperan jadi test-set atau train-set. Lalu hasil evaluasi semua tahapnya akan diambil rata-rata nya.
+
+Tujuannya yaitu agar didapatkan hasil model evaluasi yang lebih akurat dan stabil juga menghindari bias dari satu pembagian data.
+
+
